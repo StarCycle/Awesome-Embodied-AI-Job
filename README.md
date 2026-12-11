@@ -28,6 +28,7 @@ This repository is licensed under the [CC BY-NC 4.0](https://creativecommons.org
 
 ## 1. Long-term Jobs | 长期招聘
 
+- [EmbodiedCN 具身中国](https://embodiedcn.com/) - 收录 628 款人形机器人型号、250 家厂商与 826 项配置的可溯源中文目录与参数对比平台（另提供 [法语版 Entropy Robot](https://entropyrobot.com/) 与 [西语版 LookForBot](https://lookforbot.com/)）。
 ## 2. Rolling Recruitment | 滚动招聘
 
 **[2026.2.24]**
